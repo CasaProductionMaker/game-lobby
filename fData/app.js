@@ -41,7 +41,7 @@ async function submitToDB() {
 	setTimeout(() => {
 		buttonLocked = false;
 		submitButton.classList.toggle("lockedbutton", false);
-	}, 2000);
+	}, 5000);
 }
 
 async function loadNewOne() {
